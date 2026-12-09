@@ -188,6 +188,45 @@ def try_commons(name, query):
     return None
 
 
+BAD_TITLE = re.compile(r'logo|signature|autograph|card|statue|wax|poster|bobblehead|\.svg|signing|portrait|headshot|illustration|\bart\b| and | & | with |\bwife\b|\bson\b|\bfamily\b|congress|white house|interview|press conference', re.I)
+
+
+def try_action(name, spec):
+    """In-game / action photo from Wikimedia Commons for a player. spec = 'Full Name' or 'Full Name#2' (pick the 3rd best).
+    Looks in the player's Commons category first, then a plain search; keeps single-player JPEGs whose title has the last name,
+    newest year in the title first. Never Getty (Commons is free-licence only)."""
+    idx = 0
+    if '#' in spec:
+        spec, i = spec.rsplit('#', 1); idx = int(i)
+    last = norm(spec.split()[-1] if spec.split()[-1].lower() not in ('jr.', 'jr', 'ii', 'iii', 'iv') else spec.split()[-2])
+    titles = []
+    cat = get('https://commons.wikimedia.org/w/api.php?action=query&format=json&list=categorymembers&cmtype=file&cmlimit=120&cmtitle='
+              + urllib.parse.quote('Category:' + spec), as_json=True)
+    titles += [m['title'] for m in (cat or {}).get('query', {}).get('categorymembers', [])]
+    if len(titles) < 6:
+        sr = get('https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=40&srsearch='
+                 + urllib.parse.quote(spec), as_json=True)
+        titles += [h['title'] for h in (sr or {}).get('query', {}).get('search', [])]
+    seen, keep = set(), []
+    for t in titles:
+        if t in seen or not re.search(r'\.jpe?g$', t, re.I) or BAD_TITLE.search(t) or last not in norm(t):
+            continue
+        seen.add(t); keep.append(t)
+    keep.sort(key=lambda t: -int((re.findall(r'(20[12]\d)', t) or ['0'])[-1]))
+    DEBUG.append(f'{name}: action candidates [{spec}] -> ' + ' | '.join(keep[:5]))
+    if idx >= len(keep):
+        return None
+    f = keep[idx]; fn = f.split(':', 1)[1]
+    base = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + urllib.parse.quote(fn.replace(' ', '_'))
+    r = None
+    for suffix in ('?width=2000', '?width=1400', '?width=1000', ''):
+        r = get(base + suffix)
+        if r and len(r[0]) > 3000: break
+    if r and len(r[0]) > 3000:
+        return r[0], 'jpg', 'https://commons.wikimedia.org/wiki/' + urllib.parse.quote(f.replace(' ', '_'))
+    return None
+
+
 def try_wiki(name, league, title_override=None):
     if title_override:
         return try_wiki_rest(name, league, title_override)
@@ -253,6 +292,14 @@ def main():
             open(os.path.join(OUT, f'{s}.{ext}'), 'wb').write(r[0])
             sources[s] = {'name': name, 'league': league, 'source': 'URL', 'url': u}
             found.append(f'{name} — URL'); print('OK', name, 'URL'); continue
+        if override and override.startswith('action:'):  # "nba: Luka Doncic Action | action:Luka Doncic"  (or "...#1" for the next-best photo)
+            res = try_action(name, override.split(':', 1)[1].strip()); origin = 'Commons'
+            if not res:
+                missing.append(f'{name} ({league})'); print('MISSING', name); continue
+            data, ext, url = res
+            open(os.path.join(OUT, f'{s}.{ext}'), 'wb').write(data)
+            sources[s] = {'name': name, 'league': league, 'source': origin, 'url': url}
+            found.append(f'{name} — {origin}'); print('OK', name, origin); continue
         if override and override.startswith('commons:'):  # "nba: LeBron James Rookie | commons:LeBron James Cavaliers 2004"
             res = try_commons(name, override.split(':', 1)[1].strip()); origin = 'Commons'
             if not res:
