@@ -821,113 +821,113 @@ nba: Drew Peterson | espn:4397689
 # NBA in-game action shots from Wikimedia Commons (free licence, never Getty): slug <name>-action, -action-b
 nba: Luka Doncic Action | action:Luka Doncic
 nba: Shai Gilgeous-Alexander Action | action:Shai Gilgeous-Alexander
-nba: Anthony Edwards Action | action:Anthony Edwards
+# curated out (wrong person / not game action): nba: Anthony Edwards Action | action:Anthony Edwards
 nba: Jaylen Brown Action | action:Jaylen Brown
 nba: Giannis Antetokounmpo Action | action:Giannis Antetokounmpo
 nba: Tyrese Maxey Action | action:Tyrese Maxey
-nba: Nikola Jokic Action | action:Nikola Jokic
+# curated out (wrong person / not game action): nba: Nikola Jokic Action | action:Nikola Jokic
 nba: Kawhi Leonard Action | action:Kawhi Leonard
-nba: Donovan Mitchell Action | action:Donovan Mitchell
-nba: Joel Embiid Action | action:Joel Embiid
-nba: Lauri Markkanen Action | action:Lauri Markkanen
+# curated out (wrong person / not game action): nba: Donovan Mitchell Action | action:Donovan Mitchell
+# curated out (wrong person / not game action): nba: Joel Embiid Action | action:Joel Embiid
+# curated out (wrong person / not game action): nba: Lauri Markkanen Action | action:Lauri Markkanen
 nba: Stephen Curry Action | action:Stephen Curry
 nba: Jalen Brunson Action | action:Jalen Brunson
-nba: Kevin Durant Action | action:Kevin Durant
-nba: Devin Booker Action | action:Devin Booker
+# curated out (wrong person / not game action): nba: Kevin Durant Action | action:Kevin Durant
+# curated out (wrong person / not game action): nba: Devin Booker Action | action:Devin Booker
 nba: Jamal Murray Action | action:Jamal Murray
 nba: Victor Wembanyama Action | action:Victor Wembanyama
-nba: Michael Porter Jr. Action | action:Michael Porter Jr.
+# curated out (wrong person / not game action): nba: Michael Porter Jr. Action | action:Michael Porter Jr.
 nba: Keyonte George Action | action:Keyonte George
 nba: James Harden Action | action:James Harden
 nba: Deni Avdija Action | action:Deni Avdija
 nba: Pascal Siakam Action | action:Pascal Siakam
 nba: Austin Reaves Action | action:Austin Reaves
 nba: Cade Cunningham Action | action:Cade Cunningham
-nba: Paolo Banchero Action | action:Paolo Banchero
-nba: Jalen Johnson Action | action:Jalen Johnson
+# curated out (wrong person / not game action): nba: Paolo Banchero Action | action:Paolo Banchero
+# curated out (wrong person / not game action): nba: Jalen Johnson Action | action:Jalen Johnson
 nba: Jayson Tatum Action | action:Jayson Tatum
 nba: Trey Murphy III Action | action:Trey Murphy III
-nba: Julius Randle Action | action:Julius Randle
+# curated out (wrong person / not game action): nba: Julius Randle Action | action:Julius Randle
 nba: Norman Powell Action | action:Norman Powell
 nba: Cooper Flagg Action | action:Cooper Flagg
 nba: Zion Williamson Action | action:Zion Williamson
 nba: Brandon Ingram Action | action:Brandon Ingram
 nba: Shaedon Sharpe Action | action:Shaedon Sharpe
-nba: Nickeil Alexander-Walker Action | action:Nickeil Alexander-Walker
+# curated out (wrong person / not game action): nba: Nickeil Alexander-Walker Action | action:Nickeil Alexander-Walker
 nba: Franz Wagner Action | action:Franz Wagner
-nba: Tyler Herro Action | action:Tyler Herro
+# curated out (wrong person / not game action): nba: Tyler Herro Action | action:Tyler Herro
 nba: Anthony Davis Action | action:Anthony Davis
 nba: Dillon Brooks Action | action:Dillon Brooks
-nba: LeBron James Action | action:LeBron James
+# curated out (wrong person / not game action): nba: LeBron James Action | action:LeBron James
 nba: Brandon Miller Action | action:Brandon Miller
-nba: Bam Adebayo Action | action:Bam Adebayo
+# curated out (wrong person / not game action): nba: Bam Adebayo Action | action:Bam Adebayo
 nba: Desmond Bane Action | action:Desmond Bane
 nba: LaMelo Ball Action | action:LaMelo Ball
-nba: Jimmy Butler III Action | action:Jimmy Butler III
-nba: Alperen Sengun Action | action:Alperen Sengun
+# curated out (wrong person / not game action): nba: Jimmy Butler III Action | action:Jimmy Butler III
+# curated out (wrong person / not game action): nba: Alperen Sengun Action | action:Alperen Sengun
 nba: Karl-Anthony Towns Action | action:Karl-Anthony Towns
-nba: Ty Jerome Action | action:Ty Jerome
+# curated out (wrong person / not game action): nba: Ty Jerome Action | action:Ty Jerome
 nba: Ja Morant Action | action:Ja Morant
-nba: Jaren Jackson Jr. Action | action:Jaren Jackson Jr.
+# curated out (wrong person / not game action): nba: Jaren Jackson Jr. Action | action:Jaren Jackson Jr.
 nba: RJ Barrett Action | action:RJ Barrett
-nba: Zach LaVine Action | action:Zach LaVine
-nba: Jalen Duren Action | action:Jalen Duren
-nba: Darius Garland Action | action:Darius Garland
+# curated out (wrong person / not game action): nba: Zach LaVine Action | action:Zach LaVine
+# curated out (wrong person / not game action): nba: Jalen Duren Action | action:Jalen Duren
+# curated out (wrong person / not game action): nba: Darius Garland Action | action:Darius Garland
 nba: CJ McCollum Action | action:CJ McCollum
 nba: Jerami Grant Action | action:Jerami Grant
 nba: Kon Knueppel Action | action:Kon Knueppel
-nba: DeMar DeRozan Action | action:DeMar DeRozan
+# curated out (wrong person / not game action): nba: DeMar DeRozan Action | action:DeMar DeRozan
 nba: Amen Thompson Action | action:Amen Thompson
 nba: Evan Mobley Action | action:Evan Mobley
 nba: Trae Young Action | action:Trae Young
-nba: De'Aaron Fox Action | action:De'Aaron Fox
-nba: Jalen Green Action | action:Jalen Green
-nba: Saddiq Bey Action | action:Saddiq Bey
+# curated out (wrong person / not game action): nba: De'Aaron Fox Action | action:De'Aaron Fox
+# curated out (wrong person / not game action): nba: Jalen Green Action | action:Jalen Green
+# curated out (wrong person / not game action): nba: Saddiq Bey Action | action:Saddiq Bey
 nba: Scottie Barnes Action | action:Scottie Barnes
-nba: Bennedict Mathurin Action | action:Bennedict Mathurin
-nba: Kevin Porter Jr. Action | action:Kevin Porter Jr.
-nba: Coby White Action | action:Coby White
+# curated out (wrong person / not game action): nba: Bennedict Mathurin Action | action:Bennedict Mathurin
+# curated out (wrong person / not game action): nba: Kevin Porter Jr. Action | action:Kevin Porter Jr.
+# curated out (wrong person / not game action): nba: Coby White Action | action:Coby White
 nba: Paul George Action | action:Paul George
-nba: Ryan Rollins Action | action:Ryan Rollins
+# curated out (wrong person / not game action): nba: Ryan Rollins Action | action:Ryan Rollins
 nba: Miles Bridges Action | action:Miles Bridges
 nba: Jalen Williams Action | action:Jalen Williams
-nba: Payton Pritchard Action | action:Payton Pritchard
+# curated out (wrong person / not game action): nba: Payton Pritchard Action | action:Payton Pritchard
 nba: Josh Giddey Action | action:Josh Giddey
 nba: Andrew Nembhard Action | action:Andrew Nembhard
 nba: OG Anunoby Action | action:OG Anunoby
 nba: Dejounte Murray Action | action:Dejounte Murray
-nba: Kristaps Porzingis Action | action:Kristaps Porzingis
+# curated out (wrong person / not game action): nba: Kristaps Porzingis Action | action:Kristaps Porzingis
 nba: Stephon Castle Action | action:Stephon Castle
-nba: Chet Holmgren Action | action:Chet Holmgren
+# curated out (wrong person / not game action): nba: Chet Holmgren Action | action:Chet Holmgren
 nba: Luka Doncic Action B | action:Luka Doncic#1
 nba: Shai Gilgeous-Alexander Action B | action:Shai Gilgeous-Alexander#1
-nba: Anthony Edwards Action B | action:Anthony Edwards#1
-nba: Jaylen Brown Action B | action:Jaylen Brown#1
-nba: Giannis Antetokounmpo Action B | action:Giannis Antetokounmpo#1
+# curated out (wrong person / not game action): nba: Anthony Edwards Action B | action:Anthony Edwards#1
+# curated out (wrong person / not game action): nba: Jaylen Brown Action B | action:Jaylen Brown#1
+# curated out (wrong person / not game action): nba: Giannis Antetokounmpo Action B | action:Giannis Antetokounmpo#1
 nba: Tyrese Maxey Action B | action:Tyrese Maxey#1
 nba: Nikola Jokic Action B | action:Nikola Jokic#1
 nba: Kawhi Leonard Action B | action:Kawhi Leonard#1
 nba: Donovan Mitchell Action B | action:Donovan Mitchell#1
-nba: Joel Embiid Action B | action:Joel Embiid#1
+# curated out (wrong person / not game action): nba: Joel Embiid Action B | action:Joel Embiid#1
 nba: Lauri Markkanen Action B | action:Lauri Markkanen#1
 nba: Stephen Curry Action B | action:Stephen Curry#1
-nba: Jalen Brunson Action B | action:Jalen Brunson#1
-nba: Kevin Durant Action B | action:Kevin Durant#1
-nba: Devin Booker Action B | action:Devin Booker#1
+# curated out (wrong person / not game action): nba: Jalen Brunson Action B | action:Jalen Brunson#1
+# curated out (wrong person / not game action): nba: Kevin Durant Action B | action:Kevin Durant#1
+# curated out (wrong person / not game action): nba: Devin Booker Action B | action:Devin Booker#1
 nba: Jamal Murray Action B | action:Jamal Murray#1
 nba: Victor Wembanyama Action B | action:Victor Wembanyama#1
 nba: Michael Porter Jr. Action B | action:Michael Porter Jr.#1
 nba: Keyonte George Action B | action:Keyonte George#1
 nba: James Harden Action B | action:James Harden#1
-nba: Deni Avdija Action B | action:Deni Avdija#1
+# curated out (wrong person / not game action): nba: Deni Avdija Action B | action:Deni Avdija#1
 nba: Pascal Siakam Action B | action:Pascal Siakam#1
 nba: Austin Reaves Action B | action:Austin Reaves#1
 nba: Cade Cunningham Action B | action:Cade Cunningham#1
-nba: Paolo Banchero Action B | action:Paolo Banchero#1
-nba: Jalen Johnson Action B | action:Jalen Johnson#1
+# curated out (wrong person / not game action): nba: Paolo Banchero Action B | action:Paolo Banchero#1
+# curated out (wrong person / not game action): nba: Jalen Johnson Action B | action:Jalen Johnson#1
 nba: Jayson Tatum Action B | action:Jayson Tatum#1
 nba: Trey Murphy III Action B | action:Trey Murphy III#1
-nba: Julius Randle Action B | action:Julius Randle#1
+# curated out (wrong person / not game action): nba: Julius Randle Action B | action:Julius Randle#1
 nba: Norman Powell Action B | action:Norman Powell#1
 nba: Cooper Flagg Action B | action:Cooper Flagg#1
 nba: Zion Williamson Action B | action:Zion Williamson#1
@@ -937,5 +937,5 @@ nba: Nickeil Alexander-Walker Action B | action:Nickeil Alexander-Walker#1
 nba: Franz Wagner Action B | action:Franz Wagner#1
 nba: Tyler Herro Action B | action:Tyler Herro#1
 nba: Anthony Davis Action B | action:Anthony Davis#1
-nba: Dillon Brooks Action B | action:Dillon Brooks#1
+# curated out (wrong person / not game action): nba: Dillon Brooks Action B | action:Dillon Brooks#1
 nba: LeBron James Action B | action:LeBron James#1

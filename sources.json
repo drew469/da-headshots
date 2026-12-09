@@ -125,12 +125,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png"
  },
- "alperen-sengun-action": {
-  "league": "nba",
-  "name": "Alperen Sengun Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AAlperen_%C5%9Eeng%C3%BCn_-_Ergin_Ataman_-_Ayd%C4%B1n_%C3%96rs_-_Yi%C4%9Fit_Onan_20260628.jpg"
- },
  "amar-e-stoudemire": {
   "league": "nba",
   "name": "Amar'e Stoudemire",
@@ -238,18 +232,6 @@
   "name": "Anthony Edwards",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png"
- },
- "anthony-edwards-action": {
-  "league": "nba",
-  "name": "Anthony Edwards Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AAnthony_Edwards_2018_-_1_in_6_181029-F-VX890-1029_%28cropped%29.jpg"
- },
- "anthony-edwards-action-b": {
-  "league": "nba",
-  "name": "Anthony Edwards Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AAnthony_Edwards_2018_-_1_in_6_181029-F-VX890-1029.jpg"
  },
  "anthony-edwards-full": {
   "league": "nba",
@@ -365,12 +347,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png"
  },
- "bam-adebayo-action": {
-  "league": "nba",
-  "name": "Bam Adebayo Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3A20160330_MCDAAG_Bam_Adebayo_defends_the_rim_%281%29.jpg"
- },
  "barry-sanders": {
   "league": "nfl",
   "name": "Barry Sanders",
@@ -406,12 +382,6 @@
   "name": "Bennedict Mathurin",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683634.png"
- },
- "bennedict-mathurin-action": {
-  "league": "nba",
-  "name": "Bennedict Mathurin Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ABennedict_Mathurin_%28cropped%29.jpg"
  },
  "bez-mbeng": {
   "league": "nba",
@@ -707,12 +677,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433255.png"
  },
- "chet-holmgren-action": {
-  "league": "nba",
-  "name": "Chet Holmgren Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AChet_Holmgren.jpg"
- },
  "chris-boucher": {
   "league": "nba",
   "name": "Chris Boucher",
@@ -772,12 +736,6 @@
   "name": "Coby White",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395651.png"
- },
- "coby-white-action": {
-  "league": "nba",
-  "name": "Coby White Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ACoby_White_goes_up_for_a_lay-up.jpg"
  },
  "cody-williams": {
   "league": "nba",
@@ -941,12 +899,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png"
  },
- "darius-garland-action": {
-  "league": "nba",
-  "name": "Darius Garland Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ADarius_Garland_%2851914202462%29.jpg"
- },
  "david-roddy": {
   "league": "nba",
   "name": "David Roddy",
@@ -970,12 +922,6 @@
   "name": "De'Aaron Fox",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png"
- },
- "de-aaron-fox-action": {
-  "league": "nba",
-  "name": "De'Aaron Fox Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AFoxMarch2019.jpeg"
  },
  "de-andre-hunter": {
   "league": "nba",
@@ -1043,12 +989,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3978.png"
  },
- "demar-derozan-action": {
-  "league": "nba",
-  "name": "DeMar DeRozan Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ADeMar_DeRozan_2022.jpg"
- },
  "demarcus-ware": {
   "league": "nfl",
   "name": "DeMarcus Ware",
@@ -1066,12 +1006,6 @@
   "name": "Deni Avdija",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png"
- },
- "deni-avdija-action-b": {
-  "league": "nba",
-  "name": "Deni Avdija Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ADeni_Avdija_2022_%2852380408867%29.jpg"
  },
  "dennis-rodman": {
   "league": "nba",
@@ -1127,18 +1061,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3136193.png"
  },
- "devin-booker-action": {
-  "league": "nba",
-  "name": "Devin Booker Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ADevin_Booker_%28basketball%2C_born_1991%29_6_Olimpia_Milan_Euroleague_20260320_%287%29.jpg"
- },
- "devin-booker-action-b": {
-  "league": "nba",
-  "name": "Devin Booker Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ADevin_Booker_31_FC_Bayern_M%C3%BCnchen_%28Basketball%29_20241112_%286%29.jpg"
- },
  "devin-carter": {
   "league": "nba",
   "name": "Devin Carter",
@@ -1156,12 +1078,6 @@
   "name": "Dillon Brooks",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3155526.png"
- },
- "dillon-brooks-action-b": {
-  "league": "nba",
-  "name": "Dillon Brooks Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ADillon_Brooks.jpg"
  },
  "domantas-sabonis": {
   "league": "nba",
@@ -1198,12 +1114,6 @@
   "name": "Donovan Mitchell",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png"
- },
- "donovan-mitchell-action": {
-  "league": "nba",
-  "name": "Donovan Mitchell Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ALuka_Doncic_Lakers_Deandre_Hunter_Donovan_Mitchell_Cavaliers_Jan_2026.jpg"
  },
  "donovan-mitchell-action-b": {
   "league": "nba",
@@ -1420,12 +1330,6 @@
   "name": "Giannis Antetokounmpo",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png"
- },
- "giannis-antetokounmpo-action-b": {
-  "league": "nba",
-  "name": "Giannis Antetokounmpo Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AGiannis_Antetokounmpo_vs_Golden_State_Warriors_2025.jpg"
  },
  "giannis-full": {
   "league": "nba",
@@ -1733,23 +1637,11 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png"
  },
- "jalen-brunson-action-b": {
-  "league": "nba",
-  "name": "Jalen Brunson Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AJalen_Brunson_2023_2_%28cropped%29.jpg"
- },
  "jalen-duren": {
   "league": "nba",
   "name": "Jalen Duren",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433621.png"
- },
- "jalen-duren-action": {
-  "league": "nba",
-  "name": "Jalen Duren Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AJalen_Duren_fights_for_rebound_1232026.jpg"
  },
  "jalen-green": {
   "league": "nba",
@@ -1757,29 +1649,11 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4437244.png"
  },
- "jalen-green-action": {
-  "league": "nba",
-  "name": "Jalen Green Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AJalen_Green_2022_%28cropped%29.jpg"
- },
  "jalen-johnson": {
   "league": "nba",
   "name": "Jalen Johnson",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png"
- },
- "jalen-johnson-action": {
-  "league": "nba",
-  "name": "Jalen Johnson Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AJalenJohnsonNicoletHighFeb2019.jpg"
- },
- "jalen-johnson-action-b": {
-  "league": "nba",
-  "name": "Jalen Johnson Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AJalen_Johnson.jpg"
  },
  "jalen-pickett": {
   "league": "nba",
@@ -1925,12 +1799,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png"
  },
- "jaren-jackson-jr-action": {
-  "league": "nba",
-  "name": "Jaren Jackson Jr. Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3A20170329_MCDAAG_Jaren_Jackson_Jr._against_Mitchell_Robinson_%281%29.jpg"
- },
  "jarred-vanderbilt": {
   "league": "nba",
   "name": "Jarred Vanderbilt",
@@ -1984,12 +1852,6 @@
   "name": "Jaylen Brown",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3917376.png"
- },
- "jaylen-brown-action-b": {
-  "league": "nba",
-  "name": "Jaylen Brown Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AJaylen_Brown_2022.jpg"
  },
  "jaylen-clark": {
   "league": "nba",
@@ -2123,12 +1985,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/6430.png"
  },
- "jimmy-butler-iii-action": {
-  "league": "nba",
-  "name": "Jimmy Butler III Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ACES_2026_-_Jimmy_Butler_01.jpg"
- },
  "joakim-noah": {
   "league": "nba",
   "name": "Joakim Noah",
@@ -2152,18 +2008,6 @@
   "name": "Joel Embiid",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png"
- },
- "joel-embiid-action": {
-  "league": "nba",
-  "name": "Joel Embiid Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AJoel_Embiid%2C_Olympic_Games_2024.jpg"
- },
- "joel-embiid-action-b": {
-  "league": "nba",
-  "name": "Joel Embiid Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AJoel_Embiid_%282022_All-Star_Weekend%29_%28cropped%29.jpg"
  },
  "john-collins": {
   "league": "nba",
@@ -2399,18 +2243,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png"
  },
- "julius-randle-action": {
-  "league": "nba",
-  "name": "Julius Randle Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3A20130403_MCDAAG_Julius_Randle_attacks_Aaron_Gordon_%281%29.JPG"
- },
- "julius-randle-action-b": {
-  "league": "nba",
-  "name": "Julius Randle Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3A20130403_MCDAAG_Julius_Randle_attacks_Aaron_Gordon_%282%29.JPG"
- },
  "justin-blackmon": {
   "league": "nfl",
   "name": "Justin Blackmon",
@@ -2585,18 +2417,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png"
  },
- "kevin-durant-action": {
-  "league": "nba",
-  "name": "Kevin Durant Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AKevin_Durant_%282025_DC_Open%29_01.jpg"
- },
- "kevin-durant-action-b": {
-  "league": "nba",
-  "name": "Kevin Durant Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AKevin_Durant_%282025_DC_Open%29_02.jpg"
- },
  "kevin-durant-hq": {
   "league": "nba",
   "name": "Kevin Durant HQ",
@@ -2620,12 +2440,6 @@
   "name": "Kevin Porter Jr.",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png"
- },
- "kevin-porter-jr-action": {
-  "league": "nba",
-  "name": "Kevin Porter Jr. Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AKevin_Porter_%2848836273567%29_%28cropped%29.jpg"
  },
  "kevon-looney": {
   "league": "nba",
@@ -2722,12 +2536,6 @@
   "name": "Kristaps Porzingis",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3102531.png"
- },
- "kristaps-porzingis-action": {
-  "league": "nba",
-  "name": "Kristaps Porzingis Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AKristaps_Porzi%C5%86%C4%A3is_2022.jpg"
  },
  "kurt-warner": {
   "league": "nfl",
@@ -2831,12 +2639,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png"
  },
- "lauri-markkanen-action": {
-  "league": "nba",
-  "name": "Lauri Markkanen Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AEuroBasket_2017_-_Lauri_Markkanen_fans.jpg"
- },
  "lawrence-taylor": {
   "league": "nfl",
   "name": "Lawrence Taylor",
@@ -2854,12 +2656,6 @@
   "name": "LeBron James",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png"
- },
- "lebron-james-action": {
-  "league": "nba",
-  "name": "LeBron James Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ALeBron_James_Home_Court_museum.jpg"
  },
  "lebron-james-hq": {
   "league": "nba",
@@ -3167,12 +2963,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png"
  },
- "michael-porter-jr-action": {
-  "league": "nba",
-  "name": "Michael Porter Jr. Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3A20170329_MCDAAG_Michael_Porter_Jr._about_to_attack.jpg"
- },
  "mikal-bridges": {
   "league": "nba",
   "name": "Mikal Bridges",
@@ -3311,12 +3101,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png"
  },
- "nickeil-alexander-walker-action": {
-  "league": "nba",
-  "name": "Nickeil Alexander-Walker Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ANickeil_Alexander-Walker.jpg"
- },
  "nicolas-batum": {
   "league": "nba",
   "name": "Nicolas Batum",
@@ -3328,12 +3112,6 @@
   "name": "Nikola Jokic",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png"
- },
- "nikola-jokic-action": {
-  "league": "nba",
-  "name": "Nikola Jokic Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ANikola_Joki%C4%87_%282022%29.jpg"
  },
  "nikola-jokic-action-b": {
   "league": "nba",
@@ -3473,18 +3251,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432573.png"
  },
- "paolo-banchero-action": {
-  "league": "nba",
-  "name": "Paolo Banchero Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3APaolo_Banchero_Dunk_2020.jpg"
- },
- "paolo-banchero-action-b": {
-  "league": "nba",
-  "name": "Paolo Banchero Action B",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3APaolo_Banchero_Dominating_in_High_School.jpg"
- },
  "paolo-banchero-photo": {
   "league": "nba",
   "name": "Paolo Banchero Photo",
@@ -3574,12 +3340,6 @@
   "name": "Payton Pritchard",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png"
- },
- "payton-pritchard-action": {
-  "league": "nba",
-  "name": "Payton Pritchard Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3APayton_Pritchard_%28cropped%29.jpg"
  },
  "payton-sandfort": {
   "league": "nba",
@@ -3815,23 +3575,11 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png"
  },
- "ryan-rollins-action": {
-  "league": "nba",
-  "name": "Ryan Rollins Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AUSDA_Secretary_Brooke_Rollins_Hosts_A_Seafood_Roundtable_Discussion_on_April_15%2C_2026_%2820260415-USDA-OSEC-CDP-1023%29.jpg"
- },
  "saddiq-bey": {
   "league": "nba",
   "name": "Saddiq Bey",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397136.png"
- },
- "saddiq-bey-action": {
-  "league": "nba",
-  "name": "Saddiq Bey Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ASaddiq_Bey_20260826.JPG"
  },
  "sam-bradford": {
   "league": "nfl",
@@ -4331,12 +4079,6 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png"
  },
- "ty-jerome-action": {
-  "league": "nba",
-  "name": "Ty Jerome Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3ATY_JEROME_%28cropped%29.jpg"
- },
  "tyler-burton": {
   "league": "nba",
   "name": "Tyler Burton",
@@ -4348,12 +4090,6 @@
   "name": "Tyler Herro",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png"
- },
- "tyler-herro-action": {
-  "league": "nba",
-  "name": "Tyler Herro Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AFletcher_Magee%2C_Tyler_Herro_-_2019-03-23_NCAA_Tournament.jpg"
  },
  "tyler-kolek": {
   "league": "nba",
@@ -4588,12 +4324,6 @@
   "name": "Zach LaVine",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png"
- },
- "zach-lavine-action": {
-  "league": "nba",
-  "name": "Zach LaVine Action",
-  "source": "Commons",
-  "url": "https://commons.wikimedia.org/wiki/File%3AZach_LaVine_%282022_All-Star_Weekend%29.jpg"
  },
  "zeke-nnaji": {
   "league": "nba",
