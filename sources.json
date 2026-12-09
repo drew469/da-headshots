@@ -5,6 +5,12 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/16716.png"
  },
+ "aaron-gordon": {
+  "league": "nba",
+  "name": "Aaron Gordon",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png"
+ },
  "aaron-hernandez": {
   "league": "nfl",
   "name": "Aaron Hernandez",
@@ -23,11 +29,41 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AAaron_Hernandez_%28October_4%2C_2008%29.jpg"
  },
+ "aaron-holiday": {
+  "league": "nba",
+  "name": "Aaron Holiday",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3922230.png"
+ },
+ "aaron-nesmith": {
+  "league": "nba",
+  "name": "Aaron Nesmith",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4396909.png"
+ },
  "aaron-rodgers": {
   "league": "nfl",
   "name": "Aaron Rodgers",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/8439.png"
+ },
+ "aaron-wiggins": {
+  "league": "nba",
+  "name": "Aaron Wiggins",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397183.png"
+ },
+ "ace-bailey": {
+  "league": "nba",
+  "name": "Ace Bailey",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png"
+ },
+ "adem-bona": {
+  "league": "nba",
+  "name": "Adem Bona",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5105637.png"
  },
  "adrian-peterson": {
   "league": "nfl",
@@ -41,11 +77,35 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AAidan_Hutchinson.jpg"
  },
+ "aj-green": {
+  "league": "nba",
+  "name": "AJ Green",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397475.png"
+ },
+ "ajay-mitchell": {
+  "league": "nba",
+  "name": "Ajay Mitchell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4900671.png"
+ },
  "al-horford": {
   "league": "nba",
   "name": "Al Horford",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3213.png"
+ },
+ "alex-caruso": {
+  "league": "nba",
+  "name": "Alex Caruso",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2991350.png"
+ },
+ "alex-sarr": {
+  "league": "nba",
+  "name": "Alex Sarr",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5160992.png"
  },
  "alex-smith": {
   "league": "nfl",
@@ -59,17 +119,41 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AAlonzo_Mourning.jpg"
  },
+ "alperen-sengun": {
+  "league": "nba",
+  "name": "Alperen Sengun",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png"
+ },
  "amar-e-stoudemire": {
   "league": "nba",
   "name": "Amar'e Stoudemire",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/1727.png"
  },
+ "amen-thompson": {
+  "league": "nba",
+  "name": "Amen Thompson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4684740.png"
+ },
+ "amir-coffey": {
+  "league": "nba",
+  "name": "Amir Coffey",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066387.png"
+ },
  "amon-ra-st-brown-lions": {
   "league": "nfl",
   "name": "Amon-Ra St. Brown Lions",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AAmon-Ra_St._Brown_FanDuel_Interview.png"
+ },
+ "andre-drummond": {
+  "league": "nba",
+  "name": "Andre Drummond",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6585.png"
  },
  "andre-johnson": {
   "league": "nfl",
@@ -95,6 +179,36 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AAndrew_Luck_vs._Redskins_2018.jpg"
  },
+ "andrew-nembhard": {
+  "league": "nba",
+  "name": "Andrew Nembhard",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395712.png"
+ },
+ "andrew-wiggins": {
+  "league": "nba",
+  "name": "Andrew Wiggins",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3059319.png"
+ },
+ "anfernee-simons": {
+  "league": "nba",
+  "name": "Anfernee Simons",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png"
+ },
+ "anthony-black": {
+  "league": "nba",
+  "name": "Anthony Black",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png"
+ },
+ "anthony-davis": {
+  "league": "nba",
+  "name": "Anthony Davis",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png"
+ },
  "anthony-edwards": {
   "league": "nba",
   "name": "Anthony Edwards",
@@ -106,6 +220,12 @@
   "name": "Anthony Edwards Full",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AAnthony_Edwards_Kentavious_Caldwell-Pope_%2851734745028%29.jpg"
+ },
+ "anthony-gill": {
+  "league": "nba",
+  "name": "Anthony Gill",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2581184.png"
  },
  "antonio-brown": {
   "league": "nfl",
@@ -173,11 +293,41 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/5362.png"
  },
+ "asa-newell": {
+  "league": "nba",
+  "name": "Asa Newell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4873201.png"
+ },
+ "ausar-thompson": {
+  "league": "nba",
+  "name": "Ausar Thompson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png"
+ },
+ "austin-reaves": {
+  "league": "nba",
+  "name": "Austin Reaves",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066457.png"
+ },
+ "ayo-dosunmu": {
+  "league": "nba",
+  "name": "Ayo Dosunmu",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png"
+ },
  "baker-mayfield": {
   "league": "nfl",
   "name": "Baker Mayfield",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png"
+ },
+ "bam-adebayo": {
+  "league": "nba",
+  "name": "Bam Adebayo",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png"
  },
  "barry-sanders": {
   "league": "nfl",
@@ -190,6 +340,42 @@
   "name": "Barry Sanders Lions",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ABarry_Sanders_2019.jpg"
+ },
+ "baylor-scheierman": {
+  "league": "nba",
+  "name": "Baylor Scheierman",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4593841.png"
+ },
+ "ben-saraf": {
+  "league": "nba",
+  "name": "Ben Saraf",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5242502.png"
+ },
+ "ben-sheppard": {
+  "league": "nba",
+  "name": "Ben Sheppard",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433076.png"
+ },
+ "bennedict-mathurin": {
+  "league": "nba",
+  "name": "Bennedict Mathurin",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683634.png"
+ },
+ "bez-mbeng": {
+  "league": "nba",
+  "name": "Bez Mbeng",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4898237.png"
+ },
+ "bilal-coulibaly": {
+  "league": "nba",
+  "name": "Bilal Coulibaly",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5104155.png"
  },
  "bill-belichick": {
   "league": "nfl",
@@ -215,17 +401,143 @@
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Bill_Russell"
  },
+ "blake-hinson": {
+  "league": "nba",
+  "name": "Blake Hinson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4396963.png"
+ },
+ "blake-wesley": {
+  "league": "nba",
+  "name": "Blake Wesley",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683935.png"
+ },
  "bo-jackson": {
   "league": "nfl",
   "name": "Bo Jackson",
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Bo_Jackson"
  },
+ "bobby-portis": {
+  "league": "nba",
+  "name": "Bobby Portis",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3064482.png"
+ },
+ "bogdan-bogdanovic": {
+  "league": "nba",
+  "name": "Bogdan Bogdanovic",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3037789.png"
+ },
+ "bones-hyland": {
+  "league": "nba",
+  "name": "Bones Hyland",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png"
+ },
+ "bradley-beal": {
+  "league": "nba",
+  "name": "Bradley Beal",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6580.png"
+ },
+ "branden-carlson": {
+  "league": "nba",
+  "name": "Branden Carlson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592435.png"
+ },
+ "brandin-podziemski": {
+  "league": "nba",
+  "name": "Brandin Podziemski",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png"
+ },
  "brandon-aubrey-cowboys": {
   "league": "nfl",
   "name": "Brandon Aubrey Cowboys",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ACINvBST_2018-06-13_-_Brandon_Aubrey_%2843565763110%29_%28cropped%29.jpg"
+ },
+ "brandon-clarke": {
+  "league": "nba",
+  "name": "Brandon Clarke",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3906665.png"
+ },
+ "brandon-ingram": {
+  "league": "nba",
+  "name": "Brandon Ingram",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3913176.png"
+ },
+ "brandon-miller": {
+  "league": "nba",
+  "name": "Brandon Miller",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433287.png"
+ },
+ "brandon-williams": {
+  "league": "nba",
+  "name": "Brandon Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397040.png"
+ },
+ "brice-sensabaugh": {
+  "league": "nba",
+  "name": "Brice Sensabaugh",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png"
+ },
+ "brook-lopez": {
+  "league": "nba",
+  "name": "Brook Lopez",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3448.png"
+ },
+ "bruce-brown": {
+  "league": "nba",
+  "name": "Bruce Brown",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065670.png"
+ },
+ "bryce-mcgowens": {
+  "league": "nba",
+  "name": "Bryce McGowens",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4576086.png"
+ },
+ "bub-carrington": {
+  "league": "nba",
+  "name": "Bub Carrington",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4845374.png"
+ },
+ "buddy-hield": {
+  "league": "nba",
+  "name": "Buddy Hield",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2990984.png"
+ },
+ "cade-cunningham": {
+  "league": "nba",
+  "name": "Cade Cunningham",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432166.png"
+ },
+ "caleb-love": {
+  "league": "nba",
+  "name": "Caleb Love",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433144.png"
+ },
+ "caleb-martin": {
+  "league": "nba",
+  "name": "Caleb Martin",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3138160.png"
  },
  "calvin-johnson": {
   "league": "nfl",
@@ -245,11 +557,77 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/13994.png"
  },
+ "cam-spencer": {
+  "league": "nba",
+  "name": "Cam Spencer",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433083.png"
+ },
+ "cam-thomas": {
+  "league": "nba",
+  "name": "Cam Thomas",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432174.png"
+ },
+ "cam-whitmore": {
+  "league": "nba",
+  "name": "Cam Whitmore",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5105592.png"
+ },
+ "cameron-johnson": {
+  "league": "nba",
+  "name": "Cameron Johnson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png"
+ },
+ "cameron-payne": {
+  "league": "nba",
+  "name": "Cameron Payne",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3064230.png"
+ },
+ "caris-levert": {
+  "league": "nba",
+  "name": "Caris LeVert",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2991043.png"
+ },
+ "carter-bryant": {
+  "league": "nba",
+  "name": "Carter Bryant",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5061568.png"
+ },
+ "cason-wallace": {
+  "league": "nba",
+  "name": "Cason Wallace",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683692.png"
+ },
+ "cedric-coward": {
+  "league": "nba",
+  "name": "Cedric Coward",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png"
+ },
  "ceedee-lamb": {
   "league": "nfl",
   "name": "CeeDee Lamb",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/4241389.png"
+ },
+ "chaney-johnson": {
+  "league": "nba",
+  "name": "Chaney Johnson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5174655.png"
+ },
+ "charles-bassey": {
+  "league": "nba",
+  "name": "Charles Bassey",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png"
  },
  "chet-holmgren": {
   "league": "nba",
@@ -257,17 +635,101 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433255.png"
  },
+ "chris-boucher": {
+  "league": "nba",
+  "name": "Chris Boucher",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3948153.png"
+ },
+ "chris-paul": {
+  "league": "nba",
+  "name": "Chris Paul",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2779.png"
+ },
+ "christian-braun": {
+  "league": "nba",
+  "name": "Christian Braun",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png"
+ },
+ "christian-koloko": {
+  "league": "nba",
+  "name": "Christian Koloko",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431778.png"
+ },
+ "cj-huntley": {
+  "league": "nba",
+  "name": "CJ Huntley",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4702602.png"
+ },
+ "cj-mccollum": {
+  "league": "nba",
+  "name": "CJ McCollum",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2490149.png"
+ },
  "clay-matthews": {
   "league": "nfl",
   "name": "Clay Matthews",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/12438.png"
  },
+ "clint-capela": {
+  "league": "nba",
+  "name": "Clint Capela",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3102529.png"
+ },
  "clyde-drexler": {
   "league": "nba",
   "name": "Clyde Drexler",
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Clyde_Drexler"
+ },
+ "coby-white": {
+  "league": "nba",
+  "name": "Coby White",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395651.png"
+ },
+ "cody-williams": {
+  "league": "nba",
+  "name": "Cody Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4895758.png"
+ },
+ "cole-anthony": {
+  "league": "nba",
+  "name": "Cole Anthony",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432809.png"
+ },
+ "collin-gillespie": {
+  "league": "nba",
+  "name": "Collin Gillespie",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278585.png"
+ },
+ "collin-murray-boyles": {
+  "league": "nba",
+  "name": "Collin Murray-Boyles",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png"
+ },
+ "collin-sexton": {
+  "league": "nba",
+  "name": "Collin Sexton",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277811.png"
+ },
+ "cooper-flagg": {
+  "league": "nba",
+  "name": "Cooper Flagg",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png"
  },
  "cooper-flagg-duke": {
   "league": "mens-college-basketball",
@@ -287,6 +749,36 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/2978929.png"
  },
+ "corey-kispert": {
+  "league": "nba",
+  "name": "Corey Kispert",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png"
+ },
+ "cormac-ryan": {
+  "league": "nba",
+  "name": "Cormac Ryan",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397114.png"
+ },
+ "craig-porter-jr": {
+  "league": "nba",
+  "name": "Craig Porter Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4701233.png"
+ },
+ "d-angelo-russell": {
+  "league": "nba",
+  "name": "D'Angelo Russell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3136776.png"
+ },
+ "daeqwon-plowden": {
+  "league": "nba",
+  "name": "Daeqwon Plowden",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4279318.png"
+ },
  "dak-prescott": {
   "league": "nfl",
   "name": "Dak Prescott",
@@ -305,6 +797,24 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ADak_Prescott_by_Gage_Skidmore.jpg"
  },
+ "dalano-banton": {
+  "league": "nba",
+  "name": "Dalano Banton",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397885.png"
+ },
+ "dalen-terry": {
+  "league": "nba",
+  "name": "Dalen Terry",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433159.png"
+ },
+ "dalton-knecht": {
+  "league": "nba",
+  "name": "Dalton Knecht",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4897943.png"
+ },
  "dan-campbell-lions": {
   "league": "nfl",
   "name": "Dan Campbell Lions",
@@ -317,11 +827,83 @@
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Dan_Marino"
  },
+ "daniel-gafford": {
+  "league": "nba",
+  "name": "Daniel Gafford",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png"
+ },
+ "daniss-jenkins": {
+  "league": "nba",
+  "name": "Daniss Jenkins",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png"
+ },
+ "danny-wolf": {
+  "league": "nba",
+  "name": "Danny Wolf",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5107173.png"
+ },
+ "dariq-whitehead": {
+  "league": "nba",
+  "name": "Dariq Whitehead",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432735.png"
+ },
  "darius-garland": {
   "league": "nba",
   "name": "Darius Garland",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png"
+ },
+ "david-roddy": {
+  "league": "nba",
+  "name": "David Roddy",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4593041.png"
+ },
+ "davion-mitchell": {
+  "league": "nba",
+  "name": "Davion Mitchell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png"
+ },
+ "day-ron-sharpe": {
+  "league": "nba",
+  "name": "Day'Ron Sharpe",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432194.png"
+ },
+ "de-aaron-fox": {
+  "league": "nba",
+  "name": "De'Aaron Fox",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png"
+ },
+ "de-andre-hunter": {
+  "league": "nba",
+  "name": "De'Andre Hunter",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png"
+ },
+ "de-anthony-melton": {
+  "league": "nba",
+  "name": "De'Anthony Melton",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png"
+ },
+ "dean-wade": {
+  "league": "nba",
+  "name": "Dean Wade",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3912848.png"
+ },
+ "deandre-ayton": {
+  "league": "nba",
+  "name": "Deandre Ayton",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278129.png"
  },
  "deandre-hopkins": {
   "league": "nfl",
@@ -329,11 +911,35 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/15795.png"
  },
+ "deandre-jordan": {
+  "league": "nba",
+  "name": "DeAndre Jordan",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3442.png"
+ },
  "deion-sanders": {
   "league": "nfl",
   "name": "Deion Sanders",
   "source": "Wikipedia",
   "url": "https://commons.wikimedia.org/wiki/File:Deion_Sanders_11-May-2008_cropped.jpg"
+ },
+ "dejon-jarreau": {
+  "league": "nba",
+  "name": "DeJon Jarreau",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066796.png"
+ },
+ "dejounte-murray": {
+  "league": "nba",
+  "name": "Dejounte Murray",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3907497.png"
+ },
+ "demar-derozan": {
+  "league": "nba",
+  "name": "DeMar DeRozan",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3978.png"
  },
  "demarcus-ware": {
   "league": "nfl",
@@ -347,17 +953,89 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/13216.png"
  },
+ "deni-avdija": {
+  "league": "nba",
+  "name": "Deni Avdija",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png"
+ },
  "dennis-rodman": {
   "league": "nba",
   "name": "Dennis Rodman",
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Dennis_Rodman"
  },
+ "dennis-schroder": {
+  "league": "nba",
+  "name": "Dennis Schroder",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3032979.png"
+ },
+ "dereck-lively-ii": {
+  "league": "nba",
+  "name": "Dereck Lively II",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683688.png"
+ },
+ "derik-queen": {
+  "league": "nba",
+  "name": "Derik Queen",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4869780.png"
+ },
+ "derrick-jones-jr": {
+  "league": "nba",
+  "name": "Derrick Jones Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png"
+ },
+ "derrick-white": {
+  "league": "nba",
+  "name": "Derrick White",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3078576.png"
+ },
+ "desmond-bane": {
+  "league": "nba",
+  "name": "Desmond Bane",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png"
+ },
  "devin-booker": {
   "league": "nba",
   "name": "Devin Booker",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3136193.png"
+ },
+ "devin-carter": {
+  "league": "nba",
+  "name": "Devin Carter",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433188.png"
+ },
+ "devin-vassell": {
+  "league": "nba",
+  "name": "Devin Vassell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png"
+ },
+ "dillon-brooks": {
+  "league": "nba",
+  "name": "Dillon Brooks",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3155526.png"
+ },
+ "domantas-sabonis": {
+  "league": "nba",
+  "name": "Domantas Sabonis",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3155942.png"
+ },
+ "dominick-barlow": {
+  "league": "nba",
+  "name": "Dominick Barlow",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4870562.png"
  },
  "dominique-wilkins": {
   "league": "nba",
@@ -370,6 +1048,42 @@
   "name": "Dominique Wilkins Prime",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ADominique_Wilkins_2022.jpg"
+ },
+ "donovan-clingan": {
+  "league": "nba",
+  "name": "Donovan Clingan",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png"
+ },
+ "donovan-mitchell": {
+  "league": "nba",
+  "name": "Donovan Mitchell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png"
+ },
+ "donte-divincenzo": {
+  "league": "nba",
+  "name": "Donte DiVincenzo",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3934673.png"
+ },
+ "dorian-finney-smith": {
+  "league": "nba",
+  "name": "Dorian Finney-Smith",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2578185.png"
+ },
+ "doug-mcdermott": {
+  "league": "nba",
+  "name": "Doug McDermott",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2528588.png"
+ },
+ "drake-powell": {
+  "league": "nba",
+  "name": "Drake Powell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5037873.png"
  },
  "draymond-green": {
   "league": "nba",
@@ -389,17 +1103,107 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/2580.png"
  },
+ "drew-eubanks": {
+  "league": "nba",
+  "name": "Drew Eubanks",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3914285.png"
+ },
+ "drew-peterson": {
+  "league": "nba",
+  "name": "Drew Peterson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397689.png"
+ },
+ "dru-smith": {
+  "league": "nba",
+  "name": "Dru Smith",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066993.png"
+ },
+ "duncan-robinson": {
+  "league": "nba",
+  "name": "Duncan Robinson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png"
+ },
+ "dwight-powell": {
+  "league": "nba",
+  "name": "Dwight Powell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2531367.png"
+ },
+ "dylan-cardwell": {
+  "league": "nba",
+  "name": "Dylan Cardwell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433174.png"
+ },
+ "dylan-harper": {
+  "league": "nba",
+  "name": "Dylan Harper",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png"
+ },
+ "dyson-daniels": {
+  "league": "nba",
+  "name": "Dyson Daniels",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png"
+ },
+ "e-j-liddell": {
+  "league": "nba",
+  "name": "E.J. Liddell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432821.png"
+ },
+ "egor-demin": {
+  "league": "nba",
+  "name": "Egor Demin",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5175643.png"
+ },
  "eli-manning": {
   "league": "nfl",
   "name": "Eli Manning",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/5526.png"
  },
+ "elijah-harkless": {
+  "league": "nba",
+  "name": "Elijah Harkless",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397449.png"
+ },
  "emmitt-smith": {
   "league": "nfl",
   "name": "Emmitt Smith",
   "source": "Wikipedia",
   "url": "https://commons.wikimedia.org/wiki/File:EmmittSmith2007.jpg"
+ },
+ "eric-gordon": {
+  "league": "nba",
+  "name": "Eric Gordon",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3431.png"
+ },
+ "ethan-thompson": {
+  "league": "nba",
+  "name": "Ethan Thompson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278516.png"
+ },
+ "evan-mobley": {
+  "league": "nba",
+  "name": "Evan Mobley",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432158.png"
+ },
+ "evan-mobley-action": {
+  "league": "nba",
+  "name": "Evan Mobley Action",
+  "source": "Commons",
+  "url": "https://commons.wikimedia.org/wiki/File%3AEvan_Mobley_and_Anthony_Davis.jpg"
  },
  "fdu-2023-team": {
   "league": "mens-college-basketball",
@@ -412,6 +1216,48 @@
   "name": "Frank Gore",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/8479.png"
+ },
+ "franz-wagner": {
+  "league": "nba",
+  "name": "Franz Wagner",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png"
+ },
+ "gabe-vincent": {
+  "league": "nba",
+  "name": "Gabe Vincent",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3137259.png"
+ },
+ "garrison-mathews": {
+  "league": "nba",
+  "name": "Garrison Mathews",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3913180.png"
+ },
+ "gary-harris": {
+  "league": "nba",
+  "name": "Gary Harris",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2999547.png"
+ },
+ "gary-payton-ii": {
+  "league": "nba",
+  "name": "Gary Payton II",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png"
+ },
+ "gary-trent-jr": {
+  "league": "nba",
+  "name": "Gary Trent Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277843.png"
+ },
+ "gg-jackson": {
+  "league": "nba",
+  "name": "GG Jackson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5105550.png"
  },
  "giannis-antetokounmpo": {
   "league": "nba",
@@ -431,6 +1277,42 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJared_Goff_%26_D%27Andre_Swift_Commanders_vs_Lions_SEP2022_%28cropped%29.jpg"
  },
+ "goga-bitadze": {
+  "league": "nba",
+  "name": "Goga Bitadze",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png"
+ },
+ "gradey-dick": {
+  "league": "nba",
+  "name": "Gradey Dick",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5106258.png"
+ },
+ "grant-williams": {
+  "league": "nba",
+  "name": "Grant Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066218.png"
+ },
+ "grayson-allen": {
+  "league": "nba",
+  "name": "Grayson Allen",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3135045.png"
+ },
+ "guerschon-yabusele": {
+  "league": "nba",
+  "name": "Guerschon Yabusele",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4017844.png"
+ },
+ "gui-santos": {
+  "league": "nba",
+  "name": "Gui Santos",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png"
+ },
  "hakeem-nicks": {
   "league": "nfl",
   "name": "Hakeem Nicks",
@@ -449,11 +1331,23 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AHakeem_Olajuwon-Bill_Fitch-Ralph_Sampson.jpg"
  },
+ "harrison-barnes": {
+  "league": "nba",
+  "name": "Harrison Barnes",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6578.png"
+ },
  "harrison-butker-chiefs": {
   "league": "nfl",
   "name": "Harrison Butker Chiefs",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AHarrison_Butker_kick_%2815976939851%29.jpg"
+ },
+ "haywood-highsmith": {
+  "league": "nba",
+  "name": "Haywood Highsmith",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4291678.png"
  },
  "henry-ruggs": {
   "league": "nfl",
@@ -497,17 +1391,89 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AHenry_Ruggs.png"
  },
+ "herbert-jones": {
+  "league": "nba",
+  "name": "Herbert Jones",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277813.png"
+ },
+ "hugo-gonzalez": {
+  "league": "nba",
+  "name": "Hugo Gonzalez",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5175647.png"
+ },
+ "immanuel-quickley": {
+  "league": "nba",
+  "name": "Immanuel Quickley",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395724.png"
+ },
  "isaac-bruce": {
   "league": "nfl",
   "name": "Isaac Bruce",
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Isaac_Bruce"
  },
+ "isaac-okoro": {
+  "league": "nba",
+  "name": "Isaac Okoro",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png"
+ },
+ "isaiah-collier": {
+  "league": "nba",
+  "name": "Isaiah Collier",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683766.png"
+ },
+ "isaiah-hartenstein": {
+  "league": "nba",
+  "name": "Isaiah Hartenstein",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4222252.png"
+ },
+ "isaiah-jackson": {
+  "league": "nba",
+  "name": "Isaiah Jackson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432170.png"
+ },
+ "isaiah-joe": {
+  "league": "nba",
+  "name": "Isaiah Joe",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395702.png"
+ },
+ "isaiah-stevens": {
+  "league": "nba",
+  "name": "Isaiah Stevens",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432117.png"
+ },
+ "isaiah-stewart": {
+  "league": "nba",
+  "name": "Isaiah Stewart",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432810.png"
+ },
+ "ivica-zubac": {
+  "league": "nba",
+  "name": "Ivica Zubac",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4017837.png"
+ },
  "j-j-watt": {
   "league": "nfl",
   "name": "J.J. Watt",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/13979.png"
+ },
+ "ja-kobe-walter": {
+  "league": "nba",
+  "name": "Ja'Kobe Walter",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4684272.png"
  },
  "ja-marr-chase": {
   "league": "nfl",
@@ -527,6 +1493,48 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJa_Morant_%2851664118932%29.jpg"
  },
+ "jabari-smith-jr": {
+  "league": "nba",
+  "name": "Jabari Smith Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432639.png"
+ },
+ "jabari-walker": {
+  "league": "nba",
+  "name": "Jabari Walker",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432446.png"
+ },
+ "jaden-hardy": {
+  "league": "nba",
+  "name": "Jaden Hardy",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4868423.png"
+ },
+ "jaden-ivey": {
+  "league": "nba",
+  "name": "Jaden Ivey",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433218.png"
+ },
+ "jaden-mcdaniels": {
+  "league": "nba",
+  "name": "Jaden McDaniels",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png"
+ },
+ "jahmai-mashack": {
+  "league": "nba",
+  "name": "Jahmai Mashack",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683934.png"
+ },
+ "jaime-jaquez-jr": {
+  "league": "nba",
+  "name": "Jaime Jaquez Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432848.png"
+ },
  "jairus-lyles": {
   "league": "mens-college-basketball",
   "name": "Jairus Lyles",
@@ -538,6 +1546,66 @@
   "name": "Jairus Lyles UMBC",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJairus_Lyles_umbc.jpg"
+ },
+ "jake-laravia": {
+  "league": "nba",
+  "name": "Jake LaRavia",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592691.png"
+ },
+ "jakob-poeltl": {
+  "league": "nba",
+  "name": "Jakob Poeltl",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png"
+ },
+ "jalen-brunson": {
+  "league": "nba",
+  "name": "Jalen Brunson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png"
+ },
+ "jalen-duren": {
+  "league": "nba",
+  "name": "Jalen Duren",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433621.png"
+ },
+ "jalen-green": {
+  "league": "nba",
+  "name": "Jalen Green",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4437244.png"
+ },
+ "jalen-johnson": {
+  "league": "nba",
+  "name": "Jalen Johnson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4701230.png"
+ },
+ "jalen-pickett": {
+  "league": "nba",
+  "name": "Jalen Pickett",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4398390.png"
+ },
+ "jalen-slawson": {
+  "league": "nba",
+  "name": "Jalen Slawson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4398207.png"
+ },
+ "jalen-smith": {
+  "league": "nba",
+  "name": "Jalen Smith",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397189.png"
+ },
+ "jalen-suggs": {
+  "league": "nba",
+  "name": "Jalen Suggs",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png"
  },
  "jalen-williams": {
   "league": "nba",
@@ -557,6 +1625,48 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ATerrance_Williams_Jalen_Moore.jpg"
  },
+ "jalen-wilson": {
+  "league": "nba",
+  "name": "Jalen Wilson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431714.png"
+ },
+ "jamal-cain": {
+  "league": "nba",
+  "name": "Jamal Cain",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278572.png"
+ },
+ "jamal-murray": {
+  "league": "nba",
+  "name": "Jamal Murray",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png"
+ },
+ "jamal-shead": {
+  "league": "nba",
+  "name": "Jamal Shead",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432241.png"
+ },
+ "jamaree-bouyea": {
+  "league": "nba",
+  "name": "Jamaree Bouyea",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4280245.png"
+ },
+ "james-harden": {
+  "league": "nba",
+  "name": "James Harden",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png"
+ },
+ "james-wiseman": {
+  "league": "nba",
+  "name": "James Wiseman",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432808.png"
+ },
  "james-worthy": {
   "league": "nba",
   "name": "James Worthy",
@@ -569,11 +1679,53 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJames_Worthy_attempting_layup_vs_Houston_Rockets_1986-05-17.jpg"
  },
+ "jamir-watkins": {
+  "league": "nba",
+  "name": "Jamir Watkins",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4606840.png"
+ },
+ "jarace-walker": {
+  "league": "nba",
+  "name": "Jarace Walker",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5106060.png"
+ },
  "jared-goff-lions": {
   "league": "nfl",
   "name": "Jared Goff Lions",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJared_Goff_%26_D%27Andre_Swift_Commanders_vs_Lions_SEP2022.jpg"
+ },
+ "jared-mccain": {
+  "league": "nba",
+  "name": "Jared McCain",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png"
+ },
+ "jaren-jackson-jr": {
+  "league": "nba",
+  "name": "Jaren Jackson Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png"
+ },
+ "jarred-vanderbilt": {
+  "league": "nba",
+  "name": "Jarred Vanderbilt",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278077.png"
+ },
+ "jarrett-allen": {
+  "league": "nba",
+  "name": "Jarrett Allen",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png"
+ },
+ "jase-richardson": {
+  "league": "nba",
+  "name": "Jase Richardson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5239561.png"
  },
  "jason-witten": {
   "league": "nfl",
@@ -581,11 +1733,101 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/4527.png"
  },
+ "javon-small": {
+  "league": "nba",
+  "name": "Javon Small",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4781746.png"
+ },
+ "javonte-green": {
+  "league": "nba",
+  "name": "Javonte Green",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2596112.png"
+ },
+ "jaxson-hayes": {
+  "league": "nba",
+  "name": "Jaxson Hayes",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png"
+ },
+ "jay-huff": {
+  "league": "nba",
+  "name": "Jay Huff",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065731.png"
+ },
+ "jaylen-brown": {
+  "league": "nba",
+  "name": "Jaylen Brown",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3917376.png"
+ },
+ "jaylen-clark": {
+  "league": "nba",
+  "name": "Jaylen Clark",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png"
+ },
+ "jaylen-wells": {
+  "league": "nba",
+  "name": "Jaylen Wells",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png"
+ },
+ "jaylin-williams": {
+  "league": "nba",
+  "name": "Jaylin Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432823.png"
+ },
+ "jaylon-tyson": {
+  "league": "nba",
+  "name": "Jaylon Tyson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683747.png"
+ },
  "jayson-tatum": {
   "league": "nba",
   "name": "Jayson Tatum",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png"
+ },
+ "jayson-tatum-action": {
+  "league": "nba",
+  "name": "Jayson Tatum Action",
+  "source": "Commons",
+  "url": "https://commons.wikimedia.org/wiki/File%3ABoston_Celtics_players_Jayson_Tatum_and_Derrick_White_present_a_commemorative_jersey_to_President_Joe_Biden_during_an_event_celebrating_the_team%E2%80%99s_2024_NBA_Championship_on_November_21%2C_2024_on_the_South_Lawn_of_the_White_House.jpg"
+ },
+ "jerami-grant": {
+  "league": "nba",
+  "name": "Jerami Grant",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2991070.png"
+ },
+ "jeremiah-fears": {
+  "league": "nba",
+  "name": "Jeremiah Fears",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5144091.png"
+ },
+ "jeremiah-robinson-earl": {
+  "league": "nba",
+  "name": "Jeremiah Robinson-Earl",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432813.png"
+ },
+ "jeremy-sochan": {
+  "league": "nba",
+  "name": "Jeremy Sochan",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4610139.png"
+ },
+ "jericho-sims": {
+  "league": "nba",
+  "name": "Jericho Sims",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277922.png"
  },
  "jermichael-finley": {
   "league": "nfl",
@@ -623,9 +1865,27 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJerry_Rice_jersey.jpg"
  },
+ "jett-howard": {
+  "league": "nba",
+  "name": "Jett Howard",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5105806.png"
+ },
+ "jevon-carter": {
+  "league": "nba",
+  "name": "Jevon Carter",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3133635.png"
+ },
  "jimmy-butler": {
   "league": "nba",
   "name": "Jimmy Butler",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6430.png"
+ },
+ "jimmy-butler-iii": {
+  "league": "nba",
+  "name": "Jimmy Butler III",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/6430.png"
  },
@@ -635,11 +1895,101 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3224.png"
  },
+ "jock-landale": {
+  "league": "nba",
+  "name": "Jock Landale",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3146557.png"
+ },
  "joe-burrow": {
   "league": "nfl",
   "name": "Joe Burrow",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png"
+ },
+ "joel-embiid": {
+  "league": "nba",
+  "name": "Joel Embiid",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png"
+ },
+ "joel-embiid-action": {
+  "league": "nba",
+  "name": "Joel Embiid Action",
+  "source": "Commons",
+  "url": "https://commons.wikimedia.org/wiki/File%3AJoel_Embiid%2C_Ben_Simmons.jpg"
+ },
+ "john-collins": {
+  "league": "nba",
+  "name": "John Collins",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3908845.png"
+ },
+ "john-konchar": {
+  "league": "nba",
+  "name": "John Konchar",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3134932.png"
+ },
+ "john-poulakidas": {
+  "league": "nba",
+  "name": "John Poulakidas",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4898238.png"
+ },
+ "johnny-furphy": {
+  "league": "nba",
+  "name": "Johnny Furphy",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5157066.png"
+ },
+ "jonas-valanciunas": {
+  "league": "nba",
+  "name": "Jonas Valanciunas",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6477.png"
+ },
+ "jonathan-isaac": {
+  "league": "nba",
+  "name": "Jonathan Isaac",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065654.png"
+ },
+ "jonathan-kuminga": {
+  "league": "nba",
+  "name": "Jonathan Kuminga",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433247.png"
+ },
+ "jordan-clarkson": {
+  "league": "nba",
+  "name": "Jordan Clarkson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2528426.png"
+ },
+ "jordan-goodwin": {
+  "league": "nba",
+  "name": "Jordan Goodwin",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278402.png"
+ },
+ "jordan-hawkins": {
+  "league": "nba",
+  "name": "Jordan Hawkins",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683750.png"
+ },
+ "jordan-miller": {
+  "league": "nba",
+  "name": "Jordan Miller",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4396818.png"
+ },
+ "jordan-poole": {
+  "league": "nba",
+  "name": "Jordan Poole",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277956.png"
  },
  "jordan-reed": {
   "league": "nfl",
@@ -647,11 +1997,29 @@
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Jordan_Reed"
  },
+ "jordan-walsh": {
+  "league": "nba",
+  "name": "Jordan Walsh",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683689.png"
+ },
+ "jose-alvarado": {
+  "league": "nba",
+  "name": "Jose Alvarado",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277869.png"
+ },
  "josh-allen": {
   "league": "nfl",
   "name": "Josh Allen",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png"
+ },
+ "josh-giddey": {
+  "league": "nba",
+  "name": "Josh Giddey",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png"
  },
  "josh-gordon": {
   "league": "nfl",
@@ -707,11 +2075,65 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJosh_Gordon_2019.png"
  },
+ "josh-green": {
+  "league": "nba",
+  "name": "Josh Green",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png"
+ },
+ "josh-hart": {
+  "league": "nba",
+  "name": "Josh Hart",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3062679.png"
+ },
+ "josh-minott": {
+  "league": "nba",
+  "name": "Josh Minott",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4687718.png"
+ },
+ "josh-oduro": {
+  "league": "nba",
+  "name": "Josh Oduro",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Josh_Oduro"
+ },
+ "josh-okogie": {
+  "league": "nba",
+  "name": "Josh Okogie",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065663.png"
+ },
+ "jrue-holiday": {
+  "league": "nba",
+  "name": "Jrue Holiday",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3995.png"
+ },
+ "julian-champagnie": {
+  "league": "nba",
+  "name": "Julian Champagnie",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png"
+ },
  "julian-edelman-full": {
   "league": "nfl",
   "name": "Julian Edelman Full",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJulian_Edelman_In_2019.jpg"
+ },
+ "julian-reese": {
+  "league": "nba",
+  "name": "Julian Reese",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683742.png"
+ },
+ "julian-strawther": {
+  "league": "nba",
+  "name": "Julian Strawther",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432181.png"
  },
  "julio-jones": {
   "league": "nfl",
@@ -719,11 +2141,29 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/13982.png"
  },
+ "julius-randle": {
+  "league": "nba",
+  "name": "Julius Randle",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png"
+ },
  "justin-blackmon": {
   "league": "nfl",
   "name": "Justin Blackmon",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/14907.png"
+ },
+ "justin-champagnie": {
+  "league": "nba",
+  "name": "Justin Champagnie",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432907.png"
+ },
+ "justin-edwards": {
+  "league": "nba",
+  "name": "Justin Edwards",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4711297.png"
  },
  "justin-herbert": {
   "league": "nfl",
@@ -742,6 +2182,18 @@
   "name": "Justin Tucker Ravens",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJustin_Tucker_kicks_field_goal_in_Super_Bowl_XLVII.jpg"
+ },
+ "jusuf-nurkic": {
+  "league": "nba",
+  "name": "Jusuf Nurkic",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png"
+ },
+ "kam-jones": {
+  "league": "nba",
+  "name": "Kam Jones",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4697268.png"
  },
  "kareem-abdul-jabbar": {
   "league": "nba",
@@ -767,6 +2219,24 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png"
  },
+ "karl-anthony-towns-action": {
+  "league": "nba",
+  "name": "Karl-Anthony Towns Action",
+  "source": "Commons",
+  "url": "https://commons.wikimedia.org/wiki/File%3ATowns_and_Johnson%2C_2026_NBA_Finals.png"
+ },
+ "karlo-matkovic": {
+  "league": "nba",
+  "name": "Karlo Matkovic",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4997538.png"
+ },
+ "kasparas-jakucionis": {
+  "league": "nba",
+  "name": "Kasparas Jakucionis",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png"
+ },
  "kawhi-leonard": {
   "league": "nba",
   "name": "Kawhi Leonard",
@@ -785,11 +2255,65 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AKawhi_Leonard_Dunk_cropped.jpg"
  },
+ "keaton-wallace": {
+  "league": "nba",
+  "name": "Keaton Wallace",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4279118.png"
+ },
+ "keegan-murray": {
+  "league": "nba",
+  "name": "Keegan Murray",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4594327.png"
+ },
+ "kel-el-ware": {
+  "league": "nba",
+  "name": "Kel'el Ware",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5105623.png"
+ },
+ "keldon-johnson": {
+  "league": "nba",
+  "name": "Keldon Johnson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395723.png"
+ },
+ "kelly-oubre-jr": {
+  "league": "nba",
+  "name": "Kelly Oubre Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3133603.png"
+ },
+ "kennedy-chandler": {
+  "league": "nba",
+  "name": "Kennedy Chandler",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432646.png"
+ },
  "kenny-britt": {
   "league": "nfl",
   "name": "Kenny Britt",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/12556.png"
+ },
+ "kenrich-williams": {
+  "league": "nba",
+  "name": "Kenrich Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3133626.png"
+ },
+ "kentavious-caldwell-pope": {
+  "league": "nba",
+  "name": "Kentavious Caldwell-Pope",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png"
+ },
+ "keon-ellis": {
+  "league": "nba",
+  "name": "Keon Ellis",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4702177.png"
  },
  "kevin-durant": {
   "league": "nba",
@@ -803,17 +2327,77 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AGolden_State_Warriors_Small_Forward_Kevin_Durant_%28cropped%29.jpg"
  },
+ "kevin-huerter": {
+  "league": "nba",
+  "name": "Kevin Huerter",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066372.png"
+ },
+ "kevin-love": {
+  "league": "nba",
+  "name": "Kevin Love",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3449.png"
+ },
+ "kevin-porter-jr": {
+  "league": "nba",
+  "name": "Kevin Porter Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png"
+ },
+ "kevon-looney": {
+  "league": "nba",
+  "name": "Kevon Looney",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3155535.png"
+ },
+ "keyonte-george": {
+  "league": "nba",
+  "name": "Keyonte George",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433627.png"
+ },
+ "keyonte-george-action": {
+  "league": "nba",
+  "name": "Keyonte George Action",
+  "source": "Commons",
+  "url": "https://commons.wikimedia.org/wiki/File%3AKeyonte_George_Jan_14_2026.jpg"
+ },
  "khalil-mack": {
   "league": "nfl",
   "name": "Khalil Mack",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/16710.png"
  },
+ "khris-middleton": {
+  "league": "nba",
+  "name": "Khris Middleton",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6609.png"
+ },
+ "killian-hayes": {
+  "league": "nba",
+  "name": "Killian Hayes",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683024.png"
+ },
+ "kj-simpson": {
+  "league": "nba",
+  "name": "KJ Simpson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683834.png"
+ },
  "klay-thompson": {
   "league": "nba",
   "name": "Klay Thompson",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png"
+ },
+ "kobe-brown": {
+  "league": "nba",
+  "name": "Kobe Brown",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431752.png"
  },
  "kobe-bryant": {
   "league": "nba",
@@ -827,6 +2411,30 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AKobe_Bryant_November_2003.jpg"
  },
+ "kobe-sanders": {
+  "league": "nba",
+  "name": "Kobe Sanders",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4702352.png"
+ },
+ "kon-knueppel": {
+  "league": "nba",
+  "name": "Kon Knueppel",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5061575.png"
+ },
+ "kris-dunn": {
+  "league": "nba",
+  "name": "Kris Dunn",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2991139.png"
+ },
+ "kris-murray": {
+  "league": "nba",
+  "name": "Kris Murray",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4594326.png"
+ },
  "kristaps-porzingis": {
   "league": "nba",
   "name": "Kristaps Porzingis",
@@ -838,6 +2446,24 @@
   "name": "Kurt Warner",
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Kurt_Warner"
+ },
+ "kyle-anderson": {
+  "league": "nba",
+  "name": "Kyle Anderson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2993874.png"
+ },
+ "kyle-filipowski": {
+  "league": "nba",
+  "name": "Kyle Filipowski",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4684793.png"
+ },
+ "kyle-kuzma": {
+  "league": "nba",
+  "name": "Kyle Kuzma",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3134907.png"
  },
  "kyle-pitts": {
   "league": "nfl",
@@ -851,6 +2477,18 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/6442.png"
  },
+ "kyshawn-george": {
+  "league": "nba",
+  "name": "Kyshawn George",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png"
+ },
+ "lachlan-olbrich": {
+  "league": "nba",
+  "name": "Lachlan Olbrich",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5107156.png"
+ },
  "lamar-jackson": {
   "league": "nfl",
   "name": "Lamar Jackson",
@@ -862,6 +2500,12 @@
   "name": "LaMelo Ball",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png"
+ },
+ "landry-shamet": {
+  "league": "nba",
+  "name": "Landry Shamet",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3914044.png"
  },
  "larry-bird": {
   "league": "nba",
@@ -887,11 +2531,29 @@
   "source": "Wikipedia",
   "url": "https://commons.wikimedia.org/wiki/File:Larry_Johnson_KC_Chiefs.jpg"
  },
+ "larry-nance-jr": {
+  "league": "nba",
+  "name": "Larry Nance Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2580365.png"
+ },
+ "lauri-markkanen": {
+  "league": "nba",
+  "name": "Lauri Markkanen",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png"
+ },
  "lawrence-taylor": {
   "league": "nfl",
   "name": "Lawrence Taylor",
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Lawrence_Taylor"
+ },
+ "leaky-black": {
+  "league": "nba",
+  "name": "Leaky Black",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395650.png"
  },
  "lebron-james": {
   "league": "nba",
@@ -917,11 +2579,23 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ALeBron_James_2.jpg"
  },
+ "leonard-miller": {
+  "league": "nba",
+  "name": "Leonard Miller",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5044385.png"
+ },
  "lesean-mccoy": {
   "league": "nfl",
   "name": "LeSean McCoy",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/12514.png"
+ },
+ "liam-mcneeley": {
+  "league": "nba",
+  "name": "Liam McNeeley",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5239590.png"
  },
  "lions-commanders-1": {
   "league": "nfl",
@@ -935,11 +2609,65 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ACommanders_at_Lions_%2852379164259%29.jpg"
  },
+ "lj-cryer": {
+  "league": "nba",
+  "name": "LJ Cryer",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433149.png"
+ },
+ "lonzo-ball": {
+  "league": "nba",
+  "name": "Lonzo Ball",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066421.png"
+ },
+ "luguentz-dort": {
+  "league": "nba",
+  "name": "Luguentz Dort",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397020.png"
+ },
+ "luka-doncic": {
+  "league": "nba",
+  "name": "Luka Doncic",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png"
+ },
+ "luka-doncic-action": {
+  "league": "nba",
+  "name": "Luka Doncic Action",
+  "source": "Commons",
+  "url": "https://commons.wikimedia.org/wiki/File%3ALuka_Doncic_2021_%28cropped%29.jpg"
+ },
+ "luka-garza": {
+  "league": "nba",
+  "name": "Luka Garza",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277951.png"
+ },
+ "luke-kennard": {
+  "league": "nba",
+  "name": "Luke Kennard",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3913174.png"
+ },
+ "luke-kornet": {
+  "league": "nba",
+  "name": "Luke Kornet",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3064560.png"
+ },
  "luke-kuechly": {
   "league": "nfl",
   "name": "Luke Kuechly",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/14938.png"
+ },
+ "mac-mcclung": {
+  "league": "nba",
+  "name": "Mac McClung",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397071.png"
  },
  "magic-johnson": {
   "league": "nba",
@@ -953,17 +2681,77 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AMagic_Johnson_Steve_Lipofsky_%28cropped%29.jpg"
  },
+ "malachi-smith": {
+  "league": "nba",
+  "name": "Malachi Smith",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397784.png"
+ },
+ "malevy-leons": {
+  "league": "nba",
+  "name": "Malevy Leons",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4897449.png"
+ },
+ "malik-monk": {
+  "league": "nba",
+  "name": "Malik Monk",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066262.png"
+ },
  "manu-ginobili": {
   "league": "nba",
   "name": "Manu Ginobili",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/272.png"
  },
+ "marcus-sasser": {
+  "league": "nba",
+  "name": "Marcus Sasser",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432107.png"
+ },
+ "marcus-smart": {
+  "league": "nba",
+  "name": "Marcus Smart",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2990992.png"
+ },
+ "marjon-beauchamp": {
+  "league": "nba",
+  "name": "MarJon Beauchamp",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432179.png"
+ },
+ "mark-williams": {
+  "league": "nba",
+  "name": "Mark Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4701232.png"
+ },
  "marshawn-lynch": {
   "league": "nfl",
   "name": "Marshawn Lynch",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/10456.png"
+ },
+ "marvin-bagley-iii": {
+  "league": "nba",
+  "name": "Marvin Bagley III",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277848.png"
+ },
+ "matas-buzelis": {
+  "league": "nba",
+  "name": "Matas Buzelis",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png"
+ },
+ "matisse-thybulle": {
+  "league": "nba",
+  "name": "Matisse Thybulle",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3907498.png"
  },
  "matt-ryan": {
   "league": "nfl",
@@ -989,11 +2777,47 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/12483.png"
  },
+ "max-christie": {
+  "league": "nba",
+  "name": "Max Christie",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432582.png"
+ },
+ "max-strus": {
+  "league": "nba",
+  "name": "Max Strus",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png"
+ },
+ "maxi-kleber": {
+  "league": "nba",
+  "name": "Maxi Kleber",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2960236.png"
+ },
+ "maxime-raynaud": {
+  "league": "nba",
+  "name": "Maxime Raynaud",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png"
+ },
  "micah-parsons": {
   "league": "nfl",
   "name": "Micah Parsons",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/4361423.png"
+ },
+ "micah-peavy": {
+  "league": "nba",
+  "name": "Micah Peavy",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432185.png"
+ },
+ "micah-potter": {
+  "league": "nba",
+  "name": "Micah Potter",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066399.png"
  },
  "michael-jordan": {
   "league": "nba",
@@ -1043,6 +2867,18 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AJordan_by_Lipofsky_16577.jpg"
  },
+ "michael-porter-jr": {
+  "league": "nba",
+  "name": "Michael Porter Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png"
+ },
+ "mikal-bridges": {
+  "league": "nba",
+  "name": "Mikal Bridges",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png"
+ },
  "mike-conley": {
   "league": "nba",
   "name": "Mike Conley",
@@ -1055,17 +2891,251 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png"
  },
+ "miles-bridges": {
+  "league": "nba",
+  "name": "Miles Bridges",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066383.png"
+ },
+ "miles-mcbride": {
+  "league": "nba",
+  "name": "Miles McBride",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431823.png"
+ },
+ "mitchell-robinson": {
+  "league": "nba",
+  "name": "Mitchell Robinson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png"
+ },
+ "mo-bamba": {
+  "league": "nba",
+  "name": "Mo Bamba",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277919.png"
+ },
+ "monte-morris": {
+  "league": "nba",
+  "name": "Monte Morris",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3059310.png"
+ },
+ "moritz-wagner": {
+  "league": "nba",
+  "name": "Moritz Wagner",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3150844.png"
+ },
+ "moses-moody": {
+  "league": "nba",
+  "name": "Moses Moody",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432171.png"
+ },
+ "mouhamed-gueye": {
+  "league": "nba",
+  "name": "Mouhamed Gueye",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4712863.png"
+ },
+ "moussa-cisse": {
+  "league": "nba",
+  "name": "Moussa Cisse",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4701208.png"
+ },
+ "moussa-diabate": {
+  "league": "nba",
+  "name": "Moussa Diabate",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433249.png"
+ },
+ "myles-turner": {
+  "league": "nba",
+  "name": "Myles Turner",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3133628.png"
+ },
+ "nae-qwan-tomlin": {
+  "league": "nba",
+  "name": "Nae'Qwan Tomlin",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5106268.png"
+ },
+ "naji-marshall": {
+  "league": "nba",
+  "name": "Naji Marshall",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278594.png"
+ },
+ "nate-williams": {
+  "league": "nba",
+  "name": "Nate Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397821.png"
+ },
+ "naz-reid": {
+  "league": "nba",
+  "name": "Naz Reid",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4396971.png"
+ },
+ "neemias-queta": {
+  "league": "nba",
+  "name": "Neemias Queta",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png"
+ },
+ "nic-claxton": {
+  "league": "nba",
+  "name": "Nic Claxton",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278067.png"
+ },
+ "nick-richards": {
+  "league": "nba",
+  "name": "Nick Richards",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278076.png"
+ },
+ "nick-smith-jr": {
+  "league": "nba",
+  "name": "Nick Smith Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683686.png"
+ },
+ "nickeil-alexander-walker": {
+  "league": "nba",
+  "name": "Nickeil Alexander-Walker",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png"
+ },
+ "nicolas-batum": {
+  "league": "nba",
+  "name": "Nicolas Batum",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3416.png"
+ },
  "nikola-jokic": {
   "league": "nba",
   "name": "Nikola Jokic",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png"
  },
+ "nikola-jovic": {
+  "league": "nba",
+  "name": "Nikola Jovic",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4997528.png"
+ },
+ "nikola-topic": {
+  "league": "nba",
+  "name": "Nikola Topic",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5159925.png"
+ },
+ "nikola-vucevic": {
+  "league": "nba",
+  "name": "Nikola Vucevic",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png"
+ },
+ "nique-clifford": {
+  "league": "nba",
+  "name": "Nique Clifford",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4702384.png"
+ },
+ "noah-clowney": {
+  "league": "nba",
+  "name": "Noah Clowney",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4712896.png"
+ },
+ "noah-penda": {
+  "league": "nba",
+  "name": "Noah Penda",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5214637.png"
+ },
+ "nolan-traore": {
+  "league": "nba",
+  "name": "Nolan Traore",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5279130.png"
+ },
+ "norman-powell": {
+  "league": "nba",
+  "name": "Norman Powell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png"
+ },
+ "obi-toppin": {
+  "league": "nba",
+  "name": "Obi Toppin",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278355.png"
+ },
+ "ochai-agbaji": {
+  "league": "nba",
+  "name": "Ochai Agbaji",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397018.png"
+ },
  "odell-beckham-jr": {
   "league": "nfl",
   "name": "Odell Beckham Jr.",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/16733.png"
+ },
+ "og-anunoby": {
+  "league": "nba",
+  "name": "OG Anunoby",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png"
+ },
+ "olivier-maxence-prosper": {
+  "league": "nba",
+  "name": "Olivier-Maxence Prosper",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4595400.png"
+ },
+ "omer-yurtseven": {
+  "league": "nba",
+  "name": "Omer Yurtseven",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3074213.png"
+ },
+ "onyeka-okongwu": {
+  "league": "nba",
+  "name": "Onyeka Okongwu",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png"
+ },
+ "oscar-tshiebwe": {
+  "league": "nba",
+  "name": "Oscar Tshiebwe",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432827.png"
+ },
+ "oso-ighodaro": {
+  "league": "nba",
+  "name": "Oso Ighodaro",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4601023.png"
+ },
+ "ousmane-dieng": {
+  "league": "nba",
+  "name": "Ousmane Dieng",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4997526.png"
+ },
+ "p-j-washington": {
+  "league": "nba",
+  "name": "P.J. Washington",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278078.png"
  },
  "paolo-banchero": {
   "league": "nba",
@@ -1078,6 +3148,24 @@
   "name": "Paolo Banchero Photo",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3APaolo_Banchero.png"
+ },
+ "pascal-siakam": {
+  "league": "nba",
+  "name": "Pascal Siakam",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3149673.png"
+ },
+ "pat-spencer": {
+  "league": "nba",
+  "name": "Pat Spencer",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592714.png"
+ },
+ "patrick-baldwin-jr": {
+  "league": "nba",
+  "name": "Patrick Baldwin Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433246.png"
  },
  "patrick-mahomes": {
   "league": "nfl",
@@ -1097,6 +3185,12 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3APatrick_Mahomes_2023_%28cropped%29.jpg"
  },
+ "patrick-williams": {
+  "league": "nba",
+  "name": "Patrick Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431687.png"
+ },
  "patrick-willis": {
   "league": "nfl",
   "name": "Patrick Willis",
@@ -1109,11 +3203,41 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png"
  },
+ "paul-reed": {
+  "league": "nba",
+  "name": "Paul Reed",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278562.png"
+ },
+ "payton-pritchard": {
+  "league": "nba",
+  "name": "Payton Pritchard",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png"
+ },
+ "payton-sandfort": {
+  "league": "nba",
+  "name": "Payton Sandfort",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Payton_Sandfort"
+ },
+ "pelle-larsson": {
+  "league": "nba",
+  "name": "Pelle Larsson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4601025.png"
+ },
  "percy-harvin": {
   "league": "nfl",
   "name": "Percy Harvin",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/12569.png"
+ },
+ "pete-nance": {
+  "league": "nba",
+  "name": "Pete Nance",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397233.png"
  },
  "peyton-manning": {
   "league": "nfl",
@@ -1139,11 +3263,47 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3APeyton_Manning_Throwing_TD509.png"
  },
+ "peyton-watson": {
+  "league": "nba",
+  "name": "Peyton Watson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4576087.png"
+ },
  "phil-jackson": {
   "league": "nba",
   "name": "Phil Jackson",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AHead_Coach_Phil_Jackson%2C_Chicago_Bulls_banner.jpg"
+ },
+ "pj-hall": {
+  "league": "nba",
+  "name": "PJ Hall",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4701225.png"
+ },
+ "precious-achiuwa": {
+  "league": "nba",
+  "name": "Precious Achiuwa",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431679.png"
+ },
+ "quentin-grimes": {
+  "league": "nba",
+  "name": "Quentin Grimes",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397014.png"
+ },
+ "quenton-jackson": {
+  "league": "nba",
+  "name": "Quenton Jackson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592829.png"
+ },
+ "quinten-post": {
+  "league": "nba",
+  "name": "Quinten Post",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4593016.png"
  },
  "randy-moss": {
   "league": "nfl",
@@ -1151,17 +3311,53 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/1433.png"
  },
+ "rasheer-fleming": {
+  "league": "nba",
+  "name": "Rasheer Fleming",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5105977.png"
+ },
  "ray-lewis": {
   "league": "nfl",
   "name": "Ray Lewis",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/964.png"
  },
+ "rayan-rupert": {
+  "league": "nba",
+  "name": "Rayan Rupert",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5099752.png"
+ },
+ "rayj-dennis": {
+  "league": "nba",
+  "name": "RayJ Dennis",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431941.png"
+ },
+ "reed-sheppard": {
+  "league": "nba",
+  "name": "Reed Sheppard",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4711272.png"
+ },
  "reggie-wayne": {
   "league": "nfl",
   "name": "Reggie Wayne",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/2578.png"
+ },
+ "rj-barrett": {
+  "league": "nba",
+  "name": "RJ Barrett",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png"
+ },
+ "rob-dillingham": {
+  "league": "nba",
+  "name": "Rob Dillingham",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4684275.png"
  },
  "rob-gronkowski": {
   "league": "nfl",
@@ -1175,11 +3371,53 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/14875.png"
  },
+ "robert-williams-iii": {
+  "league": "nba",
+  "name": "Robert Williams III",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066211.png"
+ },
+ "ron-harper-jr": {
+  "league": "nba",
+  "name": "Ron Harper Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397251.png"
+ },
+ "ronald-holland-ii": {
+  "league": "nba",
+  "name": "Ronald Holland II",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683771.png"
+ },
  "ronde-barber": {
   "league": "nfl",
   "name": "Ronde Barber",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/1260.png"
+ },
+ "royce-o-neale": {
+  "league": "nba",
+  "name": "Royce O'Neale",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2583632.png"
+ },
+ "rudy-gobert": {
+  "league": "nba",
+  "name": "Rudy Gobert",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png"
+ },
+ "rui-hachimura": {
+  "league": "nba",
+  "name": "Rui Hachimura",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png"
+ },
+ "russell-westbrook": {
+  "league": "nba",
+  "name": "Russell Westbrook",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3468.png"
  },
  "russell-wilson": {
   "league": "nfl",
@@ -1187,17 +3425,83 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/14881.png"
  },
+ "ryan-dunn": {
+  "league": "nba",
+  "name": "Ryan Dunn",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4888725.png"
+ },
+ "ryan-kalkbrenner": {
+  "league": "nba",
+  "name": "Ryan Kalkbrenner",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4576060.png"
+ },
+ "ryan-nembhard": {
+  "league": "nba",
+  "name": "Ryan Nembhard",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433629.png"
+ },
+ "ryan-rollins": {
+  "league": "nba",
+  "name": "Ryan Rollins",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png"
+ },
+ "saddiq-bey": {
+  "league": "nba",
+  "name": "Saddiq Bey",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397136.png"
+ },
  "sam-bradford": {
   "league": "nfl",
   "name": "Sam Bradford",
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Sam_Bradford"
  },
+ "sam-hauser": {
+  "league": "nba",
+  "name": "Sam Hauser",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065804.png"
+ },
+ "sam-merrill": {
+  "league": "nba",
+  "name": "Sam Merrill",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066757.png"
+ },
+ "sandro-mamukelashvili": {
+  "league": "nba",
+  "name": "Sandro Mamukelashvili",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278580.png"
+ },
+ "santi-aldama": {
+  "league": "nba",
+  "name": "Santi Aldama",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4593125.png"
+ },
  "saquon-barkley": {
   "league": "nfl",
   "name": "Saquon Barkley",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/3929630.png"
+ },
+ "scoot-henderson": {
+  "league": "nba",
+  "name": "Scoot Henderson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4683678.png"
+ },
+ "scottie-barnes": {
+  "league": "nba",
+  "name": "Scottie Barnes",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png"
  },
  "scottie-pippen": {
   "league": "nba",
@@ -1211,11 +3515,71 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ALipofsky_Pippen.jpg"
  },
+ "scotty-pippen-jr": {
+  "league": "nba",
+  "name": "Scotty Pippen Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431785.png"
+ },
+ "seth-curry": {
+  "league": "nba",
+  "name": "Seth Curry",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2326307.png"
+ },
+ "shaedon-sharpe": {
+  "league": "nba",
+  "name": "Shaedon Sharpe",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4914336.png"
+ },
+ "shai-gilgeous-alexander": {
+  "league": "nba",
+  "name": "Shai Gilgeous-Alexander",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png"
+ },
  "shaquille-o-neal": {
   "league": "nba",
   "name": "Shaquille O'Neal",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/614.png"
+ },
+ "sharife-cooper": {
+  "league": "nba",
+  "name": "Sharife Cooper",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432173.png"
+ },
+ "sidy-cissoko": {
+  "league": "nba",
+  "name": "Sidy Cissoko",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5081727.png"
+ },
+ "simone-fontecchio": {
+  "league": "nba",
+  "name": "Simone Fontecchio",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3899664.png"
+ },
+ "sion-james": {
+  "league": "nba",
+  "name": "Sion James",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4602025.png"
+ },
+ "skal-labissiere": {
+  "league": "nba",
+  "name": "Skal Labissiere",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3936296.png"
+ },
+ "spencer-jones": {
+  "league": "nba",
+  "name": "Spencer Jones",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592427.png"
  },
  "st-brown-lions-action": {
   "league": "nfl",
@@ -1247,6 +3611,60 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AStephen_Curry_dribbling_2016_%28cropped%29.jpg"
  },
+ "stephon-castle": {
+  "league": "nba",
+  "name": "Stephon Castle",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4845367.png"
+ },
+ "steven-adams": {
+  "league": "nba",
+  "name": "Steven Adams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2991235.png"
+ },
+ "svi-mykhailiuk": {
+  "league": "nba",
+  "name": "Svi Mykhailiuk",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3133602.png"
+ },
+ "t-j-mcconnell": {
+  "league": "nba",
+  "name": "T.J. McConnell",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2530530.png"
+ },
+ "taelon-peter": {
+  "league": "nba",
+  "name": "Taelon Peter",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4703421.png"
+ },
+ "tari-eason": {
+  "league": "nba",
+  "name": "Tari Eason",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png"
+ },
+ "taurean-prince": {
+  "league": "nba",
+  "name": "Taurean Prince",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2990962.png"
+ },
+ "taylor-hendricks": {
+  "league": "nba",
+  "name": "Taylor Hendricks",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png"
+ },
+ "terance-mann": {
+  "league": "nba",
+  "name": "Terance Mann",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3907823.png"
+ },
  "terrell-owens": {
   "league": "nfl",
   "name": "Terrell Owens",
@@ -1259,6 +3677,24 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/4468.png"
  },
+ "terrence-shannon-jr": {
+  "league": "nba",
+  "name": "Terrence Shannon Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png"
+ },
+ "thomas-bryant": {
+  "league": "nba",
+  "name": "Thomas Bryant",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3934723.png"
+ },
+ "tidjane-salaun": {
+  "league": "nba",
+  "name": "Tidjane Salaun",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5211176.png"
+ },
  "tiki-barber": {
   "league": "nfl",
   "name": "Tiki Barber",
@@ -1270,6 +3706,18 @@
   "name": "Tim Duncan",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/215.png"
+ },
+ "tim-hardaway-jr": {
+  "league": "nba",
+  "name": "Tim Hardaway Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/2528210.png"
+ },
+ "tobias-harris": {
+  "league": "nba",
+  "name": "Tobias Harris",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/6440.png"
  },
  "tom-brady": {
   "league": "nfl",
@@ -1337,6 +3785,12 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AMuseum_of_Childhood_%286952323531%29.jpg"
  },
+ "tony-bradley": {
+  "league": "nba",
+  "name": "Tony Bradley",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065673.png"
+ },
  "tony-gonzalez": {
   "league": "nfl",
   "name": "Tony Gonzalez",
@@ -1355,11 +3809,53 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3ATony_Romo_2009.JPG"
  },
+ "toumani-camara": {
+  "league": "nba",
+  "name": "Toumani Camara",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png"
+ },
+ "trae-young": {
+  "league": "nba",
+  "name": "Trae Young",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png"
+ },
  "travis-kelce": {
   "league": "nfl",
   "name": "Travis Kelce",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png"
+ },
+ "tre-johnson": {
+  "league": "nba",
+  "name": "Tre Johnson",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5238230.png"
+ },
+ "tre-jones": {
+  "league": "nba",
+  "name": "Tre Jones",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395626.png"
+ },
+ "tre-mann": {
+  "league": "nba",
+  "name": "Tre Mann",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432819.png"
+ },
+ "trendon-watford": {
+  "league": "nba",
+  "name": "Trendon Watford",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431675.png"
+ },
+ "trevon-scott": {
+  "league": "nba",
+  "name": "Trevon Scott",
+  "source": "Wikipedia",
+  "url": "https://commons.wikimedia.org/wiki/File:2026-10-03_ALBA_Berlin_gegen_Bamberg_Baskets_%28Basketball-Bundesliga_2026-27%29_by_Sandro_Halank%E2%80%93022.jpg"
  },
  "trevor-lawrence": {
   "league": "nfl",
@@ -1367,17 +3863,71 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png"
  },
+ "trey-alexander": {
+  "league": "nba",
+  "name": "Trey Alexander",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433268.png"
+ },
+ "trey-murphy-iii": {
+  "league": "nba",
+  "name": "Trey Murphy III",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png"
+ },
+ "tristan-da-silva": {
+  "league": "nba",
+  "name": "Tristan da Silva",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png"
+ },
+ "tristan-vukcevic": {
+  "league": "nba",
+  "name": "Tristan Vukcevic",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4997537.png"
+ },
+ "tristen-newton": {
+  "league": "nba",
+  "name": "Tristen Newton",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592965.png"
+ },
  "troy-polamalu": {
   "league": "nfl",
   "name": "Troy Polamalu",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/4474.png"
  },
+ "ty-jerome": {
+  "league": "nba",
+  "name": "Ty Jerome",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png"
+ },
+ "tyler-burton": {
+  "league": "nba",
+  "name": "Tyler Burton",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tyler_Burton"
+ },
  "tyler-herro": {
   "league": "nba",
   "name": "Tyler Herro",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png"
+ },
+ "tyler-kolek": {
+  "league": "nba",
+  "name": "Tyler Kolek",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433225.png"
+ },
+ "tyler-smith": {
+  "league": "nba",
+  "name": "Tyler Smith",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5167876.png"
  },
  "tyrese-haliburton": {
   "league": "nba",
@@ -1391,11 +3941,35 @@
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3A1_tyrese_haliburton_2025.jpg"
  },
+ "tyrese-martin": {
+  "league": "nba",
+  "name": "Tyrese Martin",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397179.png"
+ },
  "tyrese-maxey": {
   "league": "nba",
   "name": "Tyrese Maxey",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png"
+ },
+ "tyrese-proctor": {
+  "league": "nba",
+  "name": "Tyrese Proctor",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5023693.png"
+ },
+ "tyson-etienne": {
+  "league": "nba",
+  "name": "Tyson Etienne",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4432887.png"
+ },
+ "tyus-jones": {
+  "league": "nba",
+  "name": "Tyus Jones",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3135046.png"
  },
  "umbc-retrievers-2018": {
   "league": "mens-college-basketball",
@@ -1415,11 +3989,41 @@
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png"
  },
+ "vince-williams-jr": {
+  "league": "nba",
+  "name": "Vince Williams Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4397227.png"
+ },
+ "vit-krejci": {
+  "league": "nba",
+  "name": "Vit Krejci",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4578893.png"
+ },
+ "vj-edgecombe": {
+  "league": "nba",
+  "name": "VJ Edgecombe",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png"
+ },
  "von-miller": {
   "league": "nfl",
   "name": "Von Miller",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nfl/players/full/13976.png"
+ },
+ "walker-kessler": {
+  "league": "nba",
+  "name": "Walker Kessler",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433136.png"
+ },
+ "walter-clayton-jr": {
+  "league": "nba",
+  "name": "Walter Clayton Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4896372.png"
  },
  "walter-payton": {
   "league": "nfl",
@@ -1433,17 +4037,77 @@
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Warrick_Dunn"
  },
+ "wendell-carter-jr": {
+  "league": "nba",
+  "name": "Wendell Carter Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png"
+ },
+ "wendell-moore-jr": {
+  "league": "nba",
+  "name": "Wendell Moore Jr.",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4592187.png"
+ },
+ "will-richard": {
+  "league": "nba",
+  "name": "Will Richard",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4897262.png"
+ },
+ "will-riley": {
+  "league": "nba",
+  "name": "Will Riley",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5144126.png"
+ },
  "wilt-chamberlain": {
   "league": "nba",
   "name": "Wilt Chamberlain",
   "source": "Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
  },
+ "yanic-konan-niederhauser": {
+  "league": "nba",
+  "name": "Yanic Konan Niederhauser",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5108024.png"
+ },
  "yao-ming": {
   "league": "nba",
   "name": "Yao Ming",
   "source": "ESPN",
   "url": "https://a.espncdn.com/i/headshots/nba/players/full/1722.png"
+ },
+ "yuki-kawamura": {
+  "league": "nba",
+  "name": "Yuki Kawamura",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5159895.png"
+ },
+ "yves-missi": {
+  "league": "nba",
+  "name": "Yves Missi",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5061589.png"
+ },
+ "zaccharie-risacher": {
+  "league": "nba",
+  "name": "Zaccharie Risacher",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/5211175.png"
+ },
+ "zach-collins": {
+  "league": "nba",
+  "name": "Zach Collins",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4066650.png"
+ },
+ "zach-edey": {
+  "league": "nba",
+  "name": "Zach Edey",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4600663.png"
  },
  "zach-edey-b": {
   "league": "mens-college-basketball",
@@ -1456,6 +4120,24 @@
   "name": "Zach Edey Purdue",
   "source": "Commons",
   "url": "https://commons.wikimedia.org/wiki/File%3AZach_Edey_defending_Jonathan_Baehre.jpg"
+ },
+ "zach-lavine": {
+  "league": "nba",
+  "name": "Zach LaVine",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png"
+ },
+ "zeke-nnaji": {
+  "league": "nba",
+  "name": "Zeke Nnaji",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4431690.png"
+ },
+ "ziaire-williams": {
+  "league": "nba",
+  "name": "Ziaire Williams",
+  "source": "ESPN",
+  "url": "https://a.espncdn.com/i/headshots/nba/players/full/4433137.png"
  },
  "zion-williamson": {
   "league": "nba",
